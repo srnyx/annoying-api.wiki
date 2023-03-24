@@ -1,7 +1,7 @@
 # Table of contents
 
-- [JSON Components](#json-components)
-- [Placeholder Parameters](#placeholder-parameters)
+- [JSON Components](#json-components-)
+- [Placeholder Parameters](#placeholder-parameters-)
 
 # JSON Components [↑](#table-of-contents)
 
