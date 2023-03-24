@@ -62,7 +62,7 @@ key2:
   # Website prompted to open when clicked: "web1"
 ```
 
-All the messages in the above example will be strung together into a single message, "display1display2display3display4display5display6display7"
+All the messages in the above example will be strung together into a single message, `display1display2display3display4display5display6display7`
 
 This way you can create something like this: `[Accept][Decline]`. When clicking on one of the options, it can run different functions/commands.
 
