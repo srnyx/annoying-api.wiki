@@ -11,3 +11,4 @@ For the API's Javadocs, please go to [jitpack.io/com/github/srnyx/annoying-api/l
   - [[Table of Contents|Messages file#table-of-contents]]
   - [[JSON Components|Messages file#json-components-]]
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
+- **[[bStats]]**
