@@ -2,6 +2,8 @@
 
 - [JSON Components](#json-components-)
 - [Placeholder Parameters](#placeholder-parameters-)
+- [Global Placeholders](#global-placeholders-)
+- [Errors](#errors-)
 
 # JSON Components [↑](#table-of-contents)
 
@@ -118,7 +120,7 @@ key4: "KDR: %kdr==#.##%" # %kdr==number%
 ```
 **If the comments are not present in your messages file, please check the plugin's wiki/documentation on GitHub!**
 
-# Global Placeholders
+# Global Placeholders [↑](#table-of-contents)
 
 Global Placeholders are placeholders that can be used in any message in the file. This is extremely useful for things like prefixes, color schemes, and more!
 
@@ -137,7 +139,7 @@ global-placeholders: # It's recommended to keep all the default global placehold
   se: "&4" # Highlight color for error messages
 ```
 
-# Errors
+# Errors [↑](#table-of-contents)
 
 Errors are very important for EVERY plugin! Annoying API has a few required (sorta) error messages to ensure everything works correctly.
 
