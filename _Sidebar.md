@@ -7,3 +7,4 @@
   - [[Table of Contents|Messages file#table-of-contents]]
   - [[JSON Components|Messages file#json-components-]]
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
+- **[[bStats]]**
