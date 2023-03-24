@@ -8,5 +8,5 @@
   - [[JSON Components|Messages file#json-components-]]
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
   - [[Global Placeholders|Messages file#global-placeholders-]]
-  - [[Errors|Errors#errors-]]
+  - [[Errors|Messages file#errors-]]
 - **[[bStats]]**
