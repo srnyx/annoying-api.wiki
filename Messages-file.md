@@ -136,3 +136,26 @@ global-placeholders: # It's recommended to keep all the default global placehold
   pe: "&c" # Base color for error messages
   se: "&4" # Highlight color for error messages
 ```
+
+# Errors
+
+Errors are very important for EVERY plugin! Annoying API has a few required (sorta) error messages to ensure everything works correctly.
+
+If one of these errors are removed, the plugin **won't** break, however, any error messages will just be sent as the error message key (example: `error.invalid-arguments`).
+
+## Default error messages
+
+```yml
+# Error messages when a player does something wrong
+error:
+  # Player doesn't have permission to use a command
+  no-permission: "%prefix%%pe%You must have %se%%permission%%pe% to use this!@@%pe%%command%@@%command%" # %permission%
+  # Console tries to use a command that can only be used by players
+  player-only: "%prefix%%pe%You must be a player to run this command!@@%pe%%command%@@%command%"
+  # Command is used with an invalid/incorrect argument
+  invalid-argument: "%prefix%%se%%argument%%pe% is an invalid argument!@@%pe%%command%@@%command%" # %argument%
+  # Command is used with multiple invalid/incorrect arguments
+  invalid-arguments: "%prefix%%pe%Invalid arguments!@@%pe%%command%@@%command%"
+  # Command is used when it's disabled
+  disabled-command: "%prefix%%se%%command%%pe% is disabled!@@%pe%%command%@@%command%"
+```
