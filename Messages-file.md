@@ -117,3 +117,22 @@ Examples: `%cooldown=time%`, `%money=number%`, `%state=boolean%`
 key4: "KDR: %kdr==#.##%" # %kdr==number%
 ```
 **If the comments are not present in your messages file, please check the plugin's wiki/documentation on GitHub!**
+
+# Global Placeholders
+
+Global Placeholders are placeholders that can be used in any message in the file. This is extremely useful for things like prefixes, color schemes, and more!
+
+Using a global placeholder is just like any other placeholder, simply surround the placeholder name with `%` (ex: `%prefix%`).
+
+**WARNING:** Global placeholders can conflict with local placeholders! Please be wary when creating your own global placeholder(s)!
+
+## Default global placeholders
+
+```yml
+global-placeholders: # It's recommended to keep all the default global placeholders (prefix, p, s, pe, se)
+  prefix: "&3&lANNOYING &8&l| &b" # Prefix for the plugin, typically used in the beginning of most messages
+  p: "&b" # Base color for non-error messages
+  s: "&3" # Highlight color for non-error messages
+  pe: "&c" # Base color for error messages
+  se: "&4" # Highlight color for error messages
+```
