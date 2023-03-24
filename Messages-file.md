@@ -3,7 +3,7 @@
 - [JSON Components](#json-components)
 - [Placeholder Parameters](#placeholder-parameters)
 
-# JSON Components
+# JSON Components [↑](#table-of-contents)
 
 JSON components allow you to send advanced, customizable, messages using Minecraft's JSON formatting system.
 
@@ -72,7 +72,7 @@ key3:
 ```
 The name of a `text` sub-key doesn't matter since it's the default component (just don't have it start with another component's name).
 
-# Placeholder Parameters
+# Placeholder Parameters [↑](#table-of-contents)
 
 *Some* placeholders will allow you to input a parameter. These parameters are used to change the output of the placeholder
 
