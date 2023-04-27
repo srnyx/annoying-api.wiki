@@ -1,4 +1,5 @@
 [Modrinth]: https://modrinth.com/plugin/annoying-api
+[Hangar]: https://hangar.papermc.io/srnyx/AnnoyingAPI
 [Polymart]: https://polymart.org/resource/3238
 [Spigot]: https://spigotmc.org/resources/106637
 [BuiltByBit]: https://builtbybit.com/resources/26658
@@ -16,6 +17,6 @@
 > © 2022 **[srnyx](https://srnyx.xyz)**  
 > Thank you for using my plugin
 >
-> **[Modrinth]** | **[Polymart]** | **[Spigot]** | **[BuiltByBit]** | **[Bukkit]**
+> **[Modrinth]** | **[Hangar]** | **[Polymart]** | **[Spigot]** | **[BuiltByBit]** | **[Bukkit]**
 > 
 > [![discordImg]][discord] [![issuesImg]][issues] [![starsImg]][stars]
