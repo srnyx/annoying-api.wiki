@@ -9,4 +9,8 @@
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
   - [[Global Placeholders|Messages file#global-placeholders-]]
   - [[Errors|Messages file#errors-]]
+- **[[File objects]]**
+  - [[Table of contents|File objects#table-of-contents]]
+  - [[Item stacks|File objects#item-stacks]]
+  - [[Recipes|File objects#recipes]]
 - **[[bStats]]**
