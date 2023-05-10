@@ -1,3 +1,5 @@
+# Table of contents
+
 - [JSON Components](#json-components-)
 - [Placeholder Parameters](#placeholder-parameters-)
 - [Global Placeholders](#global-placeholders-)
