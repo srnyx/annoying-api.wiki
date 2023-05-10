@@ -1,8 +1,8 @@
 # Table of contents
 
-- **[Item stacks](#item-stacks)**
+- **[Item stacks](#item-stacks-)**
   - [Examples](#examples)
-- **[Recipes](#recipes)**
+- **[Recipes](#recipes-)**
   - [Example](#example)
 
 **Bold** keys are REQUIRED, everything else is optional!
