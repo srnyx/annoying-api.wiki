@@ -21,7 +21,7 @@
 ## Examples
 
 ```yml
-item: # This is just the parent node, it doesn't *have* to be 'item'
+item: # This is just the parent node, it won't always be 'item'
   material: DIAMOND_PICKAXE # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
   count: 1
   damage: 561 # Since Diamond Pickaxes have 1,561 durability, the new durability will be 1,000
@@ -42,7 +42,7 @@ item: # This is just the parent node, it doesn't *have* to be 'item'
   custom-model-data: 4508 # 1.14+
 ```
 ```yml
-item: # This is just the parent node, it doesn't *have* to be 'item'
+item: # This is just the parent node, it won't always be 'item'
   material: APPLE # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
   count: 32
 ```
@@ -50,15 +50,15 @@ item: # This is just the parent node, it doesn't *have* to be 'item'
 # Recipes
 
 - **`ingredients`:** The character aliases and their corresponding materials (key is the character, value is the material) *https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html*
-- **`shape`:** The shape the recipe should take, or, if shapeless, it will be used to get the amount of each ingredient
+- **`shape`:** The shape the recipe should take, or, if shapeless, it will be used to get the amount of each ingredient. This should use the characters listed in `ingredients` and only be 3 rows
 - **`result`:** The end result of the recipe (see **[Item stacks](#item-stacks)** above for more info)
 - `shapeless`: Whether the recipe requires a specific shape
 
 ## Example
 
 ```yml
-recipe:
-  ingredients:
+recipe: # This is just the parent node, it won't always be 'recipe'
+  ingredients: # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
     A: APPLE
     G: GOLD_BLOCK
   shape:
