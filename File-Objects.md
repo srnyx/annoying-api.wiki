@@ -1,3 +1,5 @@
+# Table of contents
+
 - **[Item stacks](#item-stacks)**
   - [Examples](#examples)
 - **[Recipes](#recipes)**
@@ -5,7 +7,7 @@
 
 **Bold** keys are REQUIRED, everything else is optional!
 
-# Item stacks
+# Item stacks [↑](#table-of-contents)
 
 - **`material`:** The material of the item stack *https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html*
 - `count`: The number of items the item stack should have
@@ -47,7 +49,7 @@ item: # This is just the parent node, it won't always be 'item'
   count: 32
 ```
 
-# Recipes
+# Recipes [↑](#table-of-contents)
 
 - **`ingredients`:** The character aliases and their corresponding materials (key is the character, value is the material) *https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html*
 - **`shape`:** The shape the recipe should take, or, if shapeless, it will be used to get the amount of each ingredient. This should use the characters listed in `ingredients` and only be 3 rows
