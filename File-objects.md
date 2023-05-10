@@ -12,10 +12,10 @@
 - **`material`:** The material of the item stack *https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html*
 - `count`: The number of items the item stack should have
 - `damage`: If the stack has durability, how much damage should the stack have (max durability - damage = new durability)
-- `enchantments`: All of the different (potentially unsafe) enchantments the stack should have (key is the enchantment, value is the level) *https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html*
 - `name`: The display name of the stack, color codes are supported (using `&`)
 - `lore`: The lines of the lore of the stack, color codes are supported (using `&`)
 - `unbreakable`: Whether the stack should be marked as unbreakable or not
+- `enchantments`: All of the different (potentially unsafe) enchantments the stack should have (key is the enchantment, value is the level) *https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html*
 - `flags`: The list of item flags the stack should have *https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html*
 - `attribute-modifiers` (1.13.2+): The list of attribute modifiers the stack should have (key is the attribute, value is the amount) *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html*
 - `custom-model-data` (1.14+): The custom model data the stack should have
