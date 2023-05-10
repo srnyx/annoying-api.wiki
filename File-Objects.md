@@ -1,9 +1,9 @@
-**Bold** keys are REQUIRED, everything else is optional!
-
 - **[Item stacks](#item-stacks)**
   - [Examples](#examples)
 - **[Recipes](#recipes)**
-  - [Examples](#examples-1)
+  - [Example](#example)
+
+**Bold** keys are REQUIRED, everything else is optional!
 
 # Item stacks
 
@@ -49,4 +49,23 @@ item: # This is just the parent node, it doesn't *have* to be 'item'
 
 # Recipes
 
-## Examples
+- **`ingredients`:** The character aliases and their corresponding materials (key is the character, value is the material) *https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html*
+- **`shape`:** The shape the recipe should take, or, if shapeless, it will be used to get the amount of each ingredient
+- **`result`:** The end result of the recipe (see **[Item stacks](#item-stacks)** above for more info)
+- `shapeless`: Whether the recipe requires a specific shape
+
+## Example
+
+```yml
+recipe:
+  ingredients:
+    A: APPLE
+    G: GOLD_BLOCK
+  shape:
+    - "GGG"
+    - "GAG"
+    - "GGG"
+  result:
+    material: ENCHANTED_GOLDEN_APPLE
+  shapeless: false
+```
