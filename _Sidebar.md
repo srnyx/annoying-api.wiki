@@ -11,6 +11,6 @@
   - [[Errors|Messages file#errors-]]
 - **[[File objects]]**
   - [[Table of contents|File objects#table-of-contents]]
-  - [[Item stacks|File objects#item-stacks]]
-  - [[Recipes|File objects#recipes]]
+  - [[Item stacks|File objects#item-stacks-]]
+  - [[Recipes|File objects#recipes-]]
 - **[[bStats]]**
