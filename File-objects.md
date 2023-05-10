@@ -67,7 +67,7 @@ recipe: # This is just the parent node, it won't always be 'recipe'
     - "GGG"
     - "GAG"
     - "GGG"
+  shapeless: false
   result:
     material: ENCHANTED_GOLDEN_APPLE
-  shapeless: false
 ```
