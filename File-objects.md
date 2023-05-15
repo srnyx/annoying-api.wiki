@@ -1,11 +1,37 @@
 # Table of contents
 
+- **[Attribute modifiers](#attribute-modifiers-)**
+  - [Example](#examples)
 - **[Item stacks](#item-stacks-)**
-  - [Examples](#examples)
+  - [Examples](#examples-1)
 - **[Recipes](#recipes-)**
   - [Example](#example)
 
 **Bold** keys are REQUIRED, everything else is optional!
+
+# Attribute modifiers [↑](#table-of-contents)
+
+- **`name`:** The unique string identifier for the modifier
+- **`operation`:** The type of operation the modifier should use *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html*
+- `amount`: The amount that will be applied using the given operation (defaults to `0`, so technically required)
+- `slot` (1.13.2+): If supplied, the item must be on this equipment slot for the modifier to take effect *https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/EquipmentSlot.html*
+
+*The attribute the modifier will affect is not included here, as it is usually the name of the key like in [Item stacks](#item-stacks-)*
+
+## Examples
+
+```yml
+attribute-modifier: # This is just the parent node, it won't always be 'attribute-modifier'
+  name: health_boost
+  operation: ADD_NUMBER # https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html
+  amount: 5
+  slot: HEAD # 1.13.2+, https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/EquipmentSlot.html
+```
+```yml
+attribute-modifier: # This is just the parent node, it won't always be 'attribute-modifier'
+  name: health_boost
+  operation: MULTIPLY_SCALAR_1 # https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html
+```
 
 # Item stacks [↑](#table-of-contents)
 
@@ -17,7 +43,7 @@
 - `unbreakable`: Whether the stack should be marked as unbreakable or not
 - `enchantments`: All of the different (potentially unsafe) enchantments the stack should have (key is the enchantment, value is the level) *https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html*
 - `flags`: The list of item flags the stack should have *https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html*
-- `attribute-modifiers` (1.13.2+): The list of attribute modifiers the stack should have (key is the attribute, value is the amount) *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html*
+- `attribute-modifiers` (1.13.2+): The list of attribute modifiers the stack should have (key is the attribute, value is the [modifier data](#attribute-modifiers-)) *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html*
 - `custom-model-data` (1.14+): The custom model data the stack should have
 
 ## Examples
@@ -39,8 +65,14 @@ item: # This is just the parent node, it won't always be 'item'
     - HIDE_UNBREAKABLE
     - HIDE_ENCHANTS
   attribute-modifiers: # 1.13.2+, https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html
-    GENERIC_ATTACK_DAMAGE: 50
-    GENERIX_MAX_HEALTH: 30
+    GENERIC_ATTACK_DAMAGE:
+      name: attack_boost
+      operation: ADD_NUMBER
+      amount: 20
+    GENERIX_MAX_HEALTH:
+      name: health_boost
+      operation: ADD_SCALAR
+      amount: 5
   custom-model-data: 4508 # 1.14+
 ```
 ```yml
