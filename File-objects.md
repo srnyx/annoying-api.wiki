@@ -59,13 +59,13 @@ item: # This is just the parent node, it won't always be 'item'
   lore:
     - "&7The most epic pickaxe in the game!"
     - "&7&oMake sure not to drop it..."
-  unbreakable: true
   enchantments: # https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html
     DIG_SPEED: 5 # Efficiency 5
     LOOT_BONUS_MOBS: 2 # Looting 2
   flags: # https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html
     - HIDE_UNBREAKABLE
     - HIDE_ENCHANTS
+  unbreakable: true # 1.11+
   attribute-modifiers: # 1.13.2+, https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html
     GENERIC_ATTACK_DAMAGE:
       name: attack_boost
