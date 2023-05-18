@@ -44,6 +44,7 @@ attribute-modifier: # This is just the parent node, it won't always be 'attribut
 - `lore`: The lines of the lore of the stack, color codes are supported (using `&`)
 - `enchantments`: All of the different (potentially unsafe) enchantments the stack should have (key is the enchantment, value is the level) *https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html*
 - `flags`: The list of item flags the stack should have *https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html*
+- `data`: All of the data that should be added to the item (for internal use), all keys/values are treated as strings (do not put lists, maps, etc...)
 - `unbreakable` (1.11+): Whether the stack should be marked as unbreakable or not
 - `attribute-modifiers` (1.13.2+): The list of attribute modifiers the stack should have (key is the attribute, value is the [modifier data](#attribute-modifiers-)) *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html*
 - `custom-model-data` (1.14+): The custom model data the stack should have
@@ -65,6 +66,10 @@ item: # This is just the parent node, it won't always be 'item'
   flags: # https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html
     - HIDE_UNBREAKABLE
     - HIDE_ENCHANTS
+  data:
+    owner: srnyx
+    instakill: true
+    points: 5
   unbreakable: true # 1.11+
   attribute-modifiers: # 1.13.2+, https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html
     GENERIC_ATTACK_DAMAGE:
