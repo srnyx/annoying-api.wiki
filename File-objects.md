@@ -11,6 +11,8 @@
 
 # Attribute modifiers [↑](#table-of-contents)
 
+This is only available for 1.9 and higher!
+
 - **`name`:** The unique string identifier for the modifier
 - **`operation`:** The type of operation the modifier should use *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html*
 - `amount`: The amount that will be applied using the given operation (defaults to `0`, so technically required)
@@ -40,9 +42,9 @@ attribute-modifier: # This is just the parent node, it won't always be 'attribut
 - `damage`: If the stack has durability, how much damage should the stack have (max durability - damage = new durability)
 - `name`: The display name of the stack, color codes are supported (using `&`)
 - `lore`: The lines of the lore of the stack, color codes are supported (using `&`)
-- `unbreakable`: Whether the stack should be marked as unbreakable or not
 - `enchantments`: All of the different (potentially unsafe) enchantments the stack should have (key is the enchantment, value is the level) *https://helpch.at/docs/MC_VERSION/org/bukkit/enchantments/Enchantment.html*
 - `flags`: The list of item flags the stack should have *https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/ItemFlag.html*
+- `unbreakable` (1.11+): Whether the stack should be marked as unbreakable or not
 - `attribute-modifiers` (1.13.2+): The list of attribute modifiers the stack should have (key is the attribute, value is the [modifier data](#attribute-modifiers-)) *https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/Attribute.html*
 - `custom-model-data` (1.14+): The custom model data the stack should have
 
