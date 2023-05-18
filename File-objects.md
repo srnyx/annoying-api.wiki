@@ -69,7 +69,7 @@ item: # This is just the parent node, it won't always be 'item'
       name: attack_boost
       operation: ADD_NUMBER
       amount: 20
-    GENERIX_MAX_HEALTH:
+    GENERIC_MAX_HEALTH:
       name: health_boost
       operation: ADD_SCALAR
       amount: 5
