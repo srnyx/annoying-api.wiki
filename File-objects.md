@@ -1,5 +1,6 @@
 # Table of contents
 
+- **[Sound](#sound-)**
 - **[Attribute modifiers](#attribute-modifiers-)**
   - [Example](#examples)
 - **[Item stacks](#item-stacks-)**
@@ -8,6 +9,27 @@
   - [Example](#example)
 
 **Bold** keys are REQUIRED, everything else is optional!
+
+# Sound [↑](#table-of-contents)
+
+- **`sound`:** The ID/name of the sound that will be played *https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html*
+- `volume`: The volume at which the sound will be played (defaults to `1`)
+- `pitch`: The pitch at which the sound will be played (defaults to `1`)
+- `category` (1.11+): The category that the sound will be played through *https://helpch.at/docs/MC_VERSION/org/bukkit/SoundCategory.html*
+
+## Examples
+
+```yml
+sound: # This is just the parent node, it won't always be 'sound'
+  sound: ENTITY_GENERIC_EXPLODE # https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html
+  volume: 0.5
+  pitch: 1.5
+  category: BLOCKS # https://helpch.at/docs/MC_VERSION/org/bukkit/SoundCategory.html
+```
+```yml
+sound: # This is just the parent node, it won't always be 'sound'
+  sound: ENTITY_EXPERIENCE_ORB_PICKUP # https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html
+```
 
 # Attribute modifiers [↑](#table-of-contents)
 
