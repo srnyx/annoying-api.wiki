@@ -2,7 +2,7 @@
 
 - **[Sound](#sound-)**
   - [Examples](#examples)
-- **[Attribute modifiers](#attribute-modifiers-)**
+- **[Attribute modifier](#attribute-modifier-)**
   - [Example](#examples-1)
 - **[Item stacks](#item-stacks-)**
   - [Examples](#examples-2)
@@ -32,7 +32,7 @@ sound: # This is just the parent node, it won't always be 'sound'
   sound: ENTITY_EXPERIENCE_ORB_PICKUP # https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html
 ```
 
-# Attribute modifiers [↑](#table-of-contents)
+# Attribute modifier [↑](#table-of-contents)
 
 This is only available for 1.9 and higher!
 
