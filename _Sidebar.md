@@ -11,6 +11,8 @@
   - [[Errors|Messages file#errors-]]
 - **[[File objects]]**
   - [[Table of contents|File objects#table-of-contents]]
+  - [[Sound|File objects#sound-]]
+  - [[Attribute modifier|File objects#attribute-modifier-]]
   - [[Item stacks|File objects#item-stacks-]]
   - [[Recipes|File objects#recipes-]]
 - **[[bStats]]**
