@@ -1,10 +1,11 @@
 # Table of contents
 
 - **[Sound](#sound-)**
+  - [Examples](#examples)
 - **[Attribute modifiers](#attribute-modifiers-)**
-  - [Example](#examples)
+  - [Example](#examples-1)
 - **[Item stacks](#item-stacks-)**
-  - [Examples](#examples-1)
+  - [Examples](#examples-2)
 - **[Recipes](#recipes-)**
   - [Example](#example)
 
