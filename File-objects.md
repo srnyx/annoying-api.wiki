@@ -21,14 +21,14 @@
 ## Examples
 
 ```yml
-sound: # This is just the parent node, it won't always be 'sound'
+sound: # SOUND (this is just the parent node, it won't always be 'sound')
   sound: ENTITY_GENERIC_EXPLODE # https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html
   volume: 0.5
   pitch: 1.5
   category: BLOCKS # https://helpch.at/docs/MC_VERSION/org/bukkit/SoundCategory.html
 ```
 ```yml
-sound: # This is just the parent node, it won't always be 'sound'
+sound: # SOUND (this is just the parent node, it won't always be 'sound')
   sound: ENTITY_EXPERIENCE_ORB_PICKUP # https://helpch.at/docs/MC_VERSION/org/bukkit/Sound.html
 ```
 
@@ -46,14 +46,14 @@ This is only available for 1.9 and higher!
 ## Examples
 
 ```yml
-attribute-modifier: # This is just the parent node, it won't always be 'attribute-modifier'
+attribute-modifier: # ATTRIBUTE MODIFIER (this is just the parent node, it won't always be 'attribute-modifier')
   name: health_boost
   operation: ADD_NUMBER # https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html
   amount: 5
   slot: HEAD # 1.13.2+, https://helpch.at/docs/MC_VERSION/org/bukkit/inventory/EquipmentSlot.html
 ```
 ```yml
-attribute-modifier: # This is just the parent node, it won't always be 'attribute-modifier'
+attribute-modifier: # ATTRIBUTE MODIFIER (this is just the parent node, it won't always be 'attribute-modifier')
   name: health_boost
   operation: MULTIPLY_SCALAR_1 # https://helpch.at/docs/MC_VERSION/org/bukkit/attribute/AttributeModifier.Operation.html
 ```
@@ -75,7 +75,7 @@ attribute-modifier: # This is just the parent node, it won't always be 'attribut
 ## Examples
 
 ```yml
-item: # This is just the parent node, it won't always be 'item'
+item: # ITEM STACK (this is just the parent node, it won't always be 'item')
   material: DIAMOND_PICKAXE # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
   count: 1
   damage: 561 # Since Diamond Pickaxes have 1,561 durability, the new durability will be 1,000
@@ -106,7 +106,7 @@ item: # This is just the parent node, it won't always be 'item'
   custom-model-data: 4508 # 1.14+
 ```
 ```yml
-item: # This is just the parent node, it won't always be 'item'
+item: # ITEM STACK (this is just the parent node, it won't always be 'item')
   material: APPLE # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
   count: 32
 ```
@@ -121,7 +121,7 @@ item: # This is just the parent node, it won't always be 'item'
 ## Example
 
 ```yml
-recipe: # This is just the parent node, it won't always be 'recipe'
+recipe: # RECIPE (this is just the parent node, it won't always be 'recipe')
   ingredients: # https://helpch.at/docs/MC_VERSION/org/bukkit/Material.html
     A: APPLE
     G: GOLD_BLOCK
