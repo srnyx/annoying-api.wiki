@@ -3,8 +3,12 @@
 </p>
 
 - **[[Home]]**
+- **[[Installation]]**
+  - [[Table of contents|Installation#table-of-contents]]
+  - [[Gradle|Installation#gradle-]]
+  - [[Maven|Installation#maven-]]
 - **[[Messages file]]**
-  - [[Table of Contents|Messages file#table-of-contents]]
+  - [[Table of contents|Messages file#table-of-contents]]
   - [[JSON Components|Messages file#json-components-]]
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
   - [[Global Placeholders|Messages file#global-placeholders-]]
