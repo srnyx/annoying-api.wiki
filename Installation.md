@@ -6,12 +6,12 @@
   - [Groovy](#groovy-)
 - [Maven](#maven-)
 
-# Gradle
+# Gradle [↑](#table-of-contents)
 
-## Galaxy
+## Galaxy [↑](#table-of-contents)
 
-## Kotlin
+## Kotlin [↑](#table-of-contents)
 
-## Groovy
+## Groovy [↑](#table-of-contents)
 
-# Maven
+# Maven [↑](#table-of-contents)
