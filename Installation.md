@@ -1,3 +1,5 @@
+The API is available on [Jitpack](https://annoying-api.srnyx.com/jitpack), where you can see all of the available versions.
+
 # Table of contents
 
 - [Gradle](#gradle-)
