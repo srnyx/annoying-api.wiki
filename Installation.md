@@ -8,10 +8,10 @@
 
 # Gradle [↑](#table-of-contents)
 
-## Galaxy [↑](#table-of-contents)
+## Galaxy [↑](#gradle-)
 
-## Kotlin [↑](#table-of-contents)
+## Kotlin [↑](#gradle-)
 
-## Groovy [↑](#table-of-contents)
+## Groovy [↑](#gradle-)
 
 # Maven [↑](#table-of-contents)
