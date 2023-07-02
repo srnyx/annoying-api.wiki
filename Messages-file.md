@@ -3,7 +3,7 @@
 - [Placeholder Parameters](#placeholder-parameters-)
 - [Global Placeholders](#global-placeholders-)
 - [Errors](#errors-)
-- [JSON Components](#json-components-legacy-)
+- [JSON Components (LEGACY)](#json-components-legacy-)
 
 # Placeholder Parameters [↑](#table-of-contents)
 
