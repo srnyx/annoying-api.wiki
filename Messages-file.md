@@ -10,7 +10,7 @@
 
 The message file's format determines how it should parse colors/decorations and JSON messages (hover/click events). There are currently 2 formats:
 
-- `LEGACY`: This uses the legacy color (`&`) and JSON parsing format, outlined below in [JSON Components (LEGACY)](#json-components-legacy-) (there will be some inconsistencies with the intended behavior)
+- `LEGACY`: This uses the legacy color (`&`) and JSON parsing format ([JSON Components (LEGACY)](#json-components-legacy-)) (there will be some inconsistencies with the intended behavior)
 - `MINIMESSAGE`: This uses [Adventure's MiniMessage](https://docs.advntr.dev/minimessage) color and JSON format, which is much more simple and recommended to use
 
 ## Default format
