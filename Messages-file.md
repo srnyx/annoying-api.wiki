@@ -1,78 +1,9 @@
 # Table of contents
 
-- [JSON Components](#json-components-)
 - [Placeholder Parameters](#placeholder-parameters-)
 - [Global Placeholders](#global-placeholders-)
 - [Errors](#errors-)
-
-# JSON Components [↑](#table-of-contents)
-
-JSON components allow you to send advanced, customizable, messages using Minecraft's JSON formatting system.
-
-This section will tell you all about Annoying API's JSON system and how to use it in the messages file!
-
-## Types
-
-There are 5 different types of JSON components that can be used to send messages (each one can have hover text).
-Each one will perform a different action when hovered over or clicked:
-- `text` (HOVER) Shows text, this is the default type
-- `suggest` (CLICK) Puts text in the player's chat box
-- `copy` (CLICK) Copies text to the player's clipboard
-- `chat` (CLICK) Forces the player to send a message (`/` can be prefixed to make the player run a command)
-- `web` (CLICK) Prompts the player to open a URL in their browser
-
-The characters you put in plugin.splitters.json are used to split the message into the component arguments.
-By default, the splitter is `@@`, which is what will be used in the examples below.
-
-This is the format of a single message, all single messages are `prompt` components:
-```yml
-key1: "display1@@hover1@@prompt1"
-# Sent to player: "display1"
-# Shown on hover: "hover1"
-# Put in player's chat bar when clicked: "prompt1"
-```
-
-- `display1` cannot be empty. If it is, the key name will be sent (ex: `plugin.prefix`).
-- `hover1` can be empty. If it is, a normal (non-JSON) message will be sent.
-- `prompt1` can be empty. If it is, a `text` message will be sent.
-
-## Advanced messages
-
-These are the formats of an advanced message, all advanced message components depend on what their sub-key start with:
-```yml
-key2:
-  text: "display2@@hover2"
-  # Sent to player: "display2"
-  # Shown on hover: "hover2"
-  suggest: "display3@@hover3@@prompt2"
-  # Sent to player: "display3"
-  # Shown on hover: "hover3"
-  # Put in player's chat bar when clicked: "prompt2"
-  copy: "display4@@hover4@@clipboard1"
-  # Sent to player: "display4"
-  # Shown on hover: "hover4"
-  # Copied to player's clipboard when clicked: "clipboard1"
-  chat: "display5@@hover5@@chat1"
-  # Sent to player: "display5"
-  # Shown on hover: "hover5"
-  # Chat message sent by player when clicked: "chat1"
-  web: "display6@@hover6@@web1"
-  # Sent to player: "display6"
-  # Shown on hover: "hover6"
-  # Website prompted to open when clicked: "web1"
-```
-
-All the messages in the above example will be strung together into a single message, `display1display2display3display4display5display6display7`
-
-This way you can create something like this: `[Accept][Decline]`. When clicking on one of the options, it can run different functions/commands.
-
-To have multiple of the same components in a message, you simply have to put any text after the component's name:
-```yml
-key3:
-  command-accept: "[Accept]@@Accept the request@@/accept"
-  command-decline: "[Decline]@@Decline the request@@/deny"
-```
-The name of a `text` sub-key doesn't matter since it's the default component (just don't have it start with another component's name).
+- [JSON Components](#json-components-legacy-)
 
 # Placeholder Parameters [↑](#table-of-contents)
 
@@ -161,3 +92,72 @@ error:
   # Command is used when it's disabled
   disabled-command: "%prefix%%se%%command%%pe% is disabled!@@%pe%%command%@@%command%"
 ```
+
+# JSON Components (LEGACY) [↑](#table-of-contents)
+
+JSON components allow you to send advanced, customizable, messages using Minecraft's JSON formatting system.
+
+This section will tell you all about Annoying API's JSON system and how to use it in the messages file!
+
+## Types
+
+There are 5 different types of JSON components that can be used to send messages (each one can have hover text).
+Each one will perform a different action when hovered over or clicked:
+- `text` (HOVER) Shows text, this is the default type
+- `suggest` (CLICK) Puts text in the player's chat box
+- `copy` (CLICK) Copies text to the player's clipboard
+- `chat` (CLICK) Forces the player to send a message (`/` can be prefixed to make the player run a command)
+- `web` (CLICK) Prompts the player to open a URL in their browser
+
+The characters you put in plugin.splitters.json are used to split the message into the component arguments.
+By default, the splitter is `@@`, which is what will be used in the examples below.
+
+This is the format of a single message, all single messages are `prompt` components:
+```yml
+key1: "display1@@hover1@@prompt1"
+# Sent to player: "display1"
+# Shown on hover: "hover1"
+# Put in player's chat bar when clicked: "prompt1"
+```
+
+- `display1` cannot be empty. If it is, the key name will be sent (ex: `plugin.prefix`).
+- `hover1` can be empty. If it is, a normal (non-JSON) message will be sent.
+- `prompt1` can be empty. If it is, a `text` message will be sent.
+
+## Advanced messages
+
+These are the formats of an advanced message, all advanced message components depend on what their sub-key start with:
+```yml
+key2:
+  text: "display2@@hover2"
+  # Sent to player: "display2"
+  # Shown on hover: "hover2"
+  suggest: "display3@@hover3@@prompt2"
+  # Sent to player: "display3"
+  # Shown on hover: "hover3"
+  # Put in player's chat bar when clicked: "prompt2"
+  copy: "display4@@hover4@@clipboard1"
+  # Sent to player: "display4"
+  # Shown on hover: "hover4"
+  # Copied to player's clipboard when clicked: "clipboard1"
+  chat: "display5@@hover5@@chat1"
+  # Sent to player: "display5"
+  # Shown on hover: "hover5"
+  # Chat message sent by player when clicked: "chat1"
+  web: "display6@@hover6@@web1"
+  # Sent to player: "display6"
+  # Shown on hover: "hover6"
+  # Website prompted to open when clicked: "web1"
+```
+
+All the messages in the above example will be strung together into a single message, `display1display2display3display4display5display6display7`
+
+This way you can create something like this: `[Accept][Decline]`. When clicking on one of the options, it can run different functions/commands.
+
+To have multiple of the same components in a message, you simply have to put any text after the component's name:
+```yml
+key3:
+  command-accept: "[Accept]@@Accept the request@@/accept"
+  command-decline: "[Decline]@@Decline the request@@/deny"
+```
+The name of a `text` sub-key doesn't matter since it's the default component (just don't have it start with another component's name).
