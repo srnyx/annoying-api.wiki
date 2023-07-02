@@ -1,9 +1,21 @@
 # Table of contents
 
+- [Format](#format-)
 - [Placeholder Parameters](#placeholder-parameters-)
 - [Global Placeholders](#global-placeholders-)
 - [Errors](#errors-)
 - [JSON Components (LEGACY)](#json-components-legacy-)
+
+# Format [↑](#table-of-contents)
+
+The message file's format determines how it should parse colors/decorations and JSON messages (hover/click events). There are currently 2 formats:
+
+- `LEGACY`: This uses the legacy color (`&`) and JSON parsing format, outlined below in [JSON Components (LEGACY)](#json-components-legacy-) (there will be some inconsistencies with the intended behavior)
+- `MINIMESSAGE`: This uses [Adventure's MiniMessage](https://docs.advntr.dev/minimessage) color and JSON format, which is much more simple and recommended to use
+
+## Default format
+
+If the format isn't specified, it will use `LEGACY` to maintain backwards compatibility. However, `MINIMESSAGE` is what you'll normally see if the format is specified.
 
 # Placeholder Parameters [↑](#table-of-contents)
 
