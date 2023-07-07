@@ -5,7 +5,7 @@
 - [Global Placeholders](#global-placeholders-)
 - [Errors](#errors-)
 
-# JSON Components (LEGACY) [↑](#table-of-contents)
+# JSON Components [↑](#table-of-contents)
 
 JSON components allow you to send advanced, customizable, messages using Minecraft's JSON formatting system.
 
