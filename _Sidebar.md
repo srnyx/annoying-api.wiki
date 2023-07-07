@@ -12,7 +12,7 @@
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
   - [[Global Placeholders|Messages file#global-placeholders-]]
   - [[Errors|Messages file#errors-]]
-  - [[JSON Components (LEGACY)|Messages file#json-components-legacy-]]
+  - [[JSON Components|Messages file#json-components-]]
 - **[[File objects]]**
   - [[Table of contents|File objects#table-of-contents]]
   - [[Sound|File objects#sound-]]
