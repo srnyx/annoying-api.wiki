@@ -9,10 +9,10 @@
   - [[Maven|Installation#maven-]]
 - **[[Messages file]]**
   - [[Table of contents|Messages file#table-of-contents]]
+  - [[JSON Components|Messages file#json-components-]]
   - [[Placeholder Parameters|Messages file#placeholder-parameters-]]
   - [[Global Placeholders|Messages file#global-placeholders-]]
   - [[Errors|Messages file#errors-]]
-  - [[JSON Components|Messages file#json-components-]]
 - **[[File objects]]**
   - [[Table of contents|File objects#table-of-contents]]
   - [[Sound|File objects#sound-]]
