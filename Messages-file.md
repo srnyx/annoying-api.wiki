@@ -74,10 +74,6 @@ key3:
 ```
 The name of a `text` sub-key doesn't matter since it's the default component (just don't have it start with another component's name).
 
-## Default format
-
-If the format isn't specified, it will use `LEGACY` to maintain backwards compatibility. However, `MINIMESSAGE` is what you'll normally see if the format is specified.
-
 # Placeholder Parameters [↑](#table-of-contents)
 
 *Some* placeholders will allow you to input a parameter. These parameters are used to change the output of the placeholder
