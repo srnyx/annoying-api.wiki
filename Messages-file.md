@@ -107,7 +107,6 @@ The examples will use `==` as the splitter, but you can change it by modifying `
   **Examples (`true`):**
   - `%state==enabled//disabled%` -> `enabled`
   - `%state==yes//no%` -> `yes`
-  - `%state==on//off%` -> `on`
   - `%state==invalid%` -> `true`
 
 ## What to look for
