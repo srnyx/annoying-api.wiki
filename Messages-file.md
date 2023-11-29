@@ -108,12 +108,13 @@ The examples will use `==` as the splitter, but you can change it by modifying `
   - `%state==enabled//disabled%` -> `enabled`
   - `%state==yes//no%` -> `yes`
   - `%state==on//off%` -> `on`
+  - `%state==invalid%` -> `true`
 
 ## What to look for
 
 Placeholders that support parameters will be displayed as `%name==type%` in the message's placeholder list.
 
-Examples: `%cooldown=time%`, `%money=number%`, `%state=boolean%`
+Examples: `%cooldown==time%`, `%money==number%`, `%state==boolean%`
 
 ```yml
 key4: "KDR: %kdr==#.##%" # %kdr==number%
