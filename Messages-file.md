@@ -21,7 +21,7 @@ Each one will perform a different action when hovered over or clicked:
 - `chat` (CLICK) Forces the player to send a message (`/` can be prefixed to make the player run a command)
 - `web` (CLICK) Prompts the player to open a URL in their browser
 
-The characters you put in plugin.splitters.json are used to split the message into the component arguments.
+The characters you put in `plugin.splitters.json` are used to split the message into the component arguments.
 By default, the splitter is `@@`, which is what will be used in the examples below.
 
 This is the format of a single message, all single messages are `prompt` components:
