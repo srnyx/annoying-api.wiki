@@ -24,17 +24,17 @@ Each one will perform a different action when hovered over or clicked:
 The characters you put in `plugin.splitters.json` are used to split the message into the component arguments.
 By default, the splitter is `@@`, which is what will be used in the examples below.
 
-This is the format of a single message, all single messages are `chat` components:
+This is the format of a single message, all single messages are `suggest` components:
 ```yml
-key1: "display1@@hover1@@chat1"
+key1: "display1@@hover1@@suggest1"
 # Sent to player: "display1"
 # Shown on hover: "hover1"
-# Put in player's chat bar when clicked: "chat1"
+# Put in player's chat bar when clicked: "suggest1"
 ```
 
 - `display1` cannot be empty. If it is, the key name will be sent (ex: `plugin.prefix`).
 - `hover1` can be empty. If it is, a normal (non-JSON) message will be sent.
-- `chat1` can be empty. If it is, a `text` message will be sent.
+- `suggest1` can be empty. If it is, a `text` message will be sent.
 
 ## Advanced messages
 
@@ -44,10 +44,10 @@ key2:
   text: "display2@@hover2"
   # Sent to player: "display2"
   # Shown on hover: "hover2"
-  suggest: "display3@@hover3@@chat2"
+  suggest: "display3@@hover3@@suggest2"
   # Sent to player: "display3"
   # Shown on hover: "hover3"
-  # Put in player's chat bar when clicked: "chat2"
+  # Put in player's chat bar when clicked: "suggest2"
   copy: "display4@@hover4@@clipboard1"
   # Sent to player: "display4"
   # Shown on hover: "hover4"
