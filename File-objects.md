@@ -34,7 +34,7 @@ sound: # SOUND (this is just the parent node, it won't always be 'sound')
   sound: ENTITY_EXPERIENCE_ORB_PICKUP # https://srnyx.com/docs/spigot/org/bukkit/Sound.html
 ```
 
-# Potion Effect [↑](#table-of-contents)
+# Potion effect [↑](#table-of-contents)
 
 - **`type`:** The type of the potion effect *https://srnyx.com/docs/spigot/org/bukkit/potion/PotionEffectType.html*
 - **`duration`:** How long the effect will last for (in ticks)
