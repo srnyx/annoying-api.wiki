@@ -2,10 +2,12 @@
 
 - **[Sound](#sound-)**
   - [Examples](#examples)
+- **[Potion effect](#potion-effect-)**
+  - [Examples](#examples-1)
 - **[Attribute modifier](#attribute-modifier-)**
-  - [Example](#examples-1)
+  - [Example](#examples-2)
 - **[Item stacks](#item-stacks-)**
-  - [Examples](#examples-2)
+  - [Examples](#examples-3)
 - **[Recipes](#recipes-)**
   - [Example](#example)
 
@@ -30,6 +32,32 @@ sound: # SOUND (this is just the parent node, it won't always be 'sound')
 ```yml
 sound: # SOUND (this is just the parent node, it won't always be 'sound')
   sound: ENTITY_EXPERIENCE_ORB_PICKUP # https://srnyx.com/docs/spigot/org/bukkit/Sound.html
+```
+
+# Potion Effect [↑](#table-of-contents)
+
+- **`type`:** The type of the potion effect *https://srnyx.com/docs/spigot/org/bukkit/potion/PotionEffectType.html*
+- **`duration`:** How long the effect will last for (in ticks)
+- `amplifier`: The level of the effect, 0 being 1 in-game (defaults to `0`)
+- `ambient`: Makes potion effect produce more, translucent, particles (defaults to `true`)
+- `particles`: Whether this effect has particles (defaults to `true`)
+- `icon` (1.13+): Whether this effect has an icon (defaults to `true`)
+
+## Examples
+
+```yml
+potion-effect: # POTION EFFECT (this is just the parent node, it won't always be 'potion-effect')
+  type: SPEED # https://srnyx.com/docs/spigot/org/bukkit/potion/PotionEffectType.html
+  duration: 300 # 15 seconds
+  amplifier: 4 # Level 5 in-game
+  ambient: false
+  particles: false
+  icon: false
+```
+```yml
+potion-effect: # POTION EFFECT (this is just the parent node, it won't always be 'potion-effect')
+  type: SPEED # https://srnyx.com/docs/spigot/org/bukkit/potion/PotionEffectType.html
+  duration: 300 # 15 seconds
 ```
 
 # Attribute modifier [↑](#table-of-contents)
