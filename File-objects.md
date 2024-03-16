@@ -1,3 +1,5 @@
+**Bold** keys are REQUIRED, everything else is optional!
+
 # Table of contents
 
 - **[Sound](#sound-)**
@@ -10,8 +12,6 @@
   - [Examples](#examples-3)
 - **[Recipes](#recipes-)**
   - [Example](#example)
-
-**Bold** keys are REQUIRED, everything else is optional!
 
 # Sound [↑](#table-of-contents)
 
