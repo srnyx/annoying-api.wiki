@@ -17,7 +17,7 @@ There are 5 different types of JSON components that can be used to send messages
 Each one will perform a different action when hovered over or clicked:
 - `text` (HOVER) Shows text, this is the default type
 - `suggest` (CLICK) Puts text in the player's chat box
-- `copy` (CLICK) Copies text to the player's clipboard
+- `copy` (CLICK) Copies text to the player's clipboard. **1.15+ only!**
 - `chat` (CLICK) Forces the player to send a message (`/` can be prefixed to make the player run a command)
 - `web` (CLICK) Prompts the player to open a URL in their browser
 
