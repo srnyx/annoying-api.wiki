@@ -1,0 +1,1 @@
+Information regarding plugin data storage (storage.yml)
