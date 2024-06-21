@@ -19,4 +19,7 @@
   - [[Attribute modifier|File objects#attribute-modifier-]]
   - [[Item stacks|File objects#item-stacks-]]
   - [[Recipes|File objects#recipes-]]
+- **[[Data storage]]**
+  - [[Table of contents|Data storage#table-of-contents]]
+  - [[Migrating between storage methods|Data storage#migrating-between-storage-methods-]]
 - **[[bStats]]**
