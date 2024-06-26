@@ -15,7 +15,7 @@ Gradle is the recommended build tool to use for Annoying API. There are multiple
 
 ## Galaxy [↑](#gradle-)
 
-Galaxy is the most recommended and simplest way to install Annoying API, it uses a custom plugin made by srnyx (currently only supports Kotlin). Please see the [Gradle Galaxy wiki](https://github.com/srnyx/gradle-galaxy/wiki/Scripts#setupannoyingapi) on how to setup Annoying API using Gradle Galaxy.
+Galaxy is the most recommended and simplest way to install Annoying API, it uses a custom plugin made by srnyx (currently only supports Kotlin). Please see the [Gradle Galaxy wiki](https://github.com/srnyx/gradle-galaxy/wiki/Scripts#projectsetupannoyingapi) on how to setup Annoying API using Gradle Galaxy.
 
 ## Kotlin [↑](#gradle-)
 
