@@ -3,10 +3,8 @@
 </p>
 
 - **[[Home]]**
-- **[[Installation]]**
-  - [[Table of contents|Installation#table-of-contents]]
-  - [[Gradle|Installation#gradle-]]
-  - [[Maven|Installation#maven-]]
+
+### Server owners
 - **[[Messages file]]**
   - [[Table of contents|Messages file#table-of-contents]]
   - [[JSON Components|Messages file#json-components-]]
@@ -23,3 +21,9 @@
   - [[Table of contents|Data storage#table-of-contents]]
   - [[Migrating between storage methods|Data storage#migrating-between-storage-methods-]]
 - **[[bStats]]**
+
+### Developers
+- **[[Installation]]**
+  - [[Table of contents|Installation#table-of-contents]]
+  - [[Gradle|Installation#gradle-]]
+  - [[Maven|Installation#maven-]]
