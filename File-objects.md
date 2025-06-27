@@ -143,7 +143,7 @@ item: # ITEM STACK (this is just the parent node, it won't always be 'item')
 
 - **`ingredients`:** The character aliases and their corresponding materials (key is the character, value is the material) *https://srnyx.com/docs/spigot/org/bukkit/Material.html*
 - **`shape`:** The shape the recipe should take, or, if shapeless, it will be used to get the amount of each ingredient. This should use the characters listed in `ingredients` and only be 3 rows
-- **`result`:** The end result of the recipe (see **[Item stacks](#item-stacks)** above for more info)
+- **`result`:** The end result of the recipe (see **[Item stacks](#item-stacks-)** above for more info)
   - This may not always be required, depending on what the recipe is for and what the plugin is doing
 - `shapeless`: Whether the recipe requires a specific shape (defaults to `false`)
 
