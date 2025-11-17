@@ -17,6 +17,8 @@
   - [[Recipes|File objects#recipes-]]
 - **[[Data storage]]**
   - [[Migrating between storage methods|Data storage#migrating-between-storage-methods-]]
+- **[[Commands]]**
+  - [[Entity Selectors|Commands#entity-selectors-]]
 - **[[bStats]]**
 
 ### Developers
