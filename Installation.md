@@ -23,15 +23,16 @@ Galaxy is the most recommended and simplest way to install Annoying API, it uses
 // Required plugins
 plugins {
     java
-    id("com.github.johnrengelman.shadow") version "8.1.1" // https://github.com/johnrengelman/shadow/releases/latest
+    id("com.gradleup.shadow") version "8.3.9" // https://github.com/GradleUp/shadow/releases/latest
 }
-// Jitpack repository
+// Repository
 repositories {
-    maven("https://jitpack.io")
+    maven("https://repo.srnyx.com/releases") // For stable releases (ex: 5.2.0)
+    maven("https://repo.srnyx.com/snapshots") // For snapshot releases (ex: 6bfe359)
 }
 // Annoying API dependency declaration
 dependencies {
-    implementation("xyz.srnyx", "annoying-api", "VERSION")
+    implementation("xyz.srnyx", "annoying-api", "VERSION") // https://github.com/srnyx/annoying-api/releases/latest
 }
 // It's recommended to relocate the API to avoid conflicts
 tasks { 
@@ -47,15 +48,16 @@ tasks {
 // Required plugins
 plugins {
   id 'java'
-  id 'com.github.johnrengelman.shadow' version '8.1.1' // https://github.com/johnrengelman/shadow/releases/latest
+  id 'com.gradleup.shadow' version '8.3.9' // https://github.com/GradleUp/shadow/releases/latest
 }
-// Jitpack repository
+// Repository
 repositories {
-    maven { url = 'https://jitpack.io' }
+    maven { url = 'https://repo.srnyx.com/releases' } // For stable releases (ex: 5.2.0)
+    maven { url = 'https://repo.srnyx.com/snapshots' } // For snapshot releases (ex: 6bfe359)
 }
 // AnnoyingAPI dependency declaration
 dependencies {
-    implementation 'xyz.srnyx:annoying-api:VERSION'
+    implementation 'xyz.srnyx:annoying-api:VERSION' // https://github.com/srnyx/annoying-api/releases/latest
 }
 // It's recommended to relocate the API to avoid conflicts
 shadowJar {
@@ -65,14 +67,20 @@ shadowJar {
 
 # Maven [↑](#table-of-contents)
 
-I highly discourage using Maven as the formatting is an abomination, please see the other highly recommended options above instead!
+I highly discourage using Maven as the formatting is an abomination (and it's slow), please see the other highly recommended options above instead!
 
-* Jitpack repository
+* Repository
   ```xml
    <repositories>
+        <!-- For stable releases (ex: 5.2.0) -->
         <repository>
-            <id>jitpack</id>
-            <url>https://jitpack.io</url>
+            <id>srnyx-releases</id>
+            <url>https://repo.srnyx.com/releases</url>
+        </repository>
+        <!-- For snapshot releases (ex: 6bfe359) -->
+        <repository>
+            <id>srnyx-snapshots</id>
+            <url>https://repo.srnyx.com/snapshots</url>
         </repository>
     </repositories>
   ```
@@ -82,6 +90,7 @@ I highly discourage using Maven as the formatting is an abomination, please see 
         <dependency>
             <groupId>xyz.srnyx</groupId>
             <artifactId>annoying-api</artifactId>
+            <!-- https://github.com/srnyx/annoying-api/releases/latest -->
             <version>VERSION</version>
         </dependency>
     </dependencies>
@@ -93,7 +102,7 @@ I highly discourage using Maven as the formatting is an abomination, please see 
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-shade-plugin</artifactId>
-        <version>3.4.1</version>
+        <version>3.6.2</version>
         <executions>
           <execution>
             <phase>package</phase>
@@ -103,7 +112,7 @@ I highly discourage using Maven as the formatting is an abomination, please see 
           </execution>
         </executions>
         <configuration>
-        <!-- Exclude resources to avoid conflicts -->
+          <!-- Exclude specific resources to avoid conflicts -->
           <filters>
             <filter>
               <artifact>xyz.srnyx:*</artifact>
@@ -113,8 +122,8 @@ I highly discourage using Maven as the formatting is an abomination, please see 
               </excludes>
             </filter>
           </filters>
-          <relocations>
           <!-- It's recommended to relocate the API to avoid conflicts -->
+          <relocations>
             <relocation>
                 <pattern>xyz.srnyx.annoyingapi</pattern>
                 <shadedPattern>YOUR.PACKAGE.annoyingapi</shadedPattern>
