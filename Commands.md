@@ -6,6 +6,8 @@
 
 "Anything" = player, console, command block, etc...
 
+The default prefix is `!`, but this may differ by plugin!
+
 | Selector | Targets | Usable By |
 |:-|:-|:-|
 | `!all_players` | All online AND offline players (anyone that has joined the server) | Anything |
