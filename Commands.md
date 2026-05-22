@@ -31,4 +31,4 @@ The default prefix is `!`, but this may differ by plugin!
 | `entities` | The command is given a list of multiple entities (players + mobs). The command's action is ran for each entity. |
 | `entity` | The command is given a single entity (player or mob). The command's action is ran for that single entity. |
 
-A plugin's wiki will tell you which types are accepted by each argument. Or, you can just use context to know what is accepted (e.g. you know that a command that sets a player's prefix is not going to work on entities).
+A plugin's wiki will tell you which types are accepted by each argument (ex: `<selector: players>`). Or, you can just use context to know what is accepted (e.g. you know that a command that sets a player's prefix is not going to work on entities).
