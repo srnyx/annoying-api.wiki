@@ -4,25 +4,31 @@
 
 # Entity Selectors [↑](#table-of-contents)
 
-"Anything" = player, console, command block, etc...
+"Anything" = player, console, command block, etc.
+
+"Anything with location data" 
 
 The default prefix is `!`, but this may differ by plugin!
 
 | Selector | [Type](#types) | Targets | Usable By |
 |:-|:-|:-|:-|
-| `!all_players` | `players` | All online AND offline players (anyone that has joined the server) | Anything |
-| `!online` | `players` | All online players | Anything |
-| `!offline` | `players` | All offline players | Anything |
+| `!all_players` | `players` | All online AND offline players (anyone that has joined the server) | Anything <sup>[[1]](#def-1)</sup> |
+| `!online` | `players` | All online players | Anything <sup>[[1]](#def-1)</sup> |
+| `!offline` | `players` | All offline players | Anything <sup>[[1]](#def-1)</sup> |
 | `!self` | `player` | Player who ran the command | Player |
-| `!nearest_player` <sup>[[1]](#def-1)</sup> | `player` | Closest player (excluding self) | Player |
-| `!random_player` | `player` | A random player on the server | Anything |
-| `!entities` | `entities` | All entities (including players) | Anything |
-| `!nearest_entity` <sup>[[1]](#def-1)</sup> | `entity` | Closest entity (including players, excluding self) | Player |
-| `!random_entity` <sup>[[2]](#def-2)</sup> | `entity` | A random entity on the server (including players) | Anything |
+| `!nearest_player` <sup>[[2]](#def-2)</sup> | `player` | Closest player (excluding self) | Anything with location data <sup>[[3]](#def-3)</sup> |
+| `!random_player` | `player` | A random player on the server | Anything <sup>[[1]](#def-1)</sup> |
+| `!entities` | `entities` | All entities (including players) | Anything <sup>[[1]](#def-1)</sup> |
+| `!nearest_entity` <sup>[[2]](#def-2)</sup> | `entity` | Closest entity (including players, excluding self) | Anything with location data <sup>[[3]](#def-3)</sup> |
+| `!random_entity` <sup>[[4]](#def-4)</sup> | `entity` | A random entity on the server (including players) | Anything <sup>[[1]](#def-1)</sup> |
 
-<a name="def-1"></a> <sub>**[1]** These ignore the player that ran the command, else it would always just run it for themselves.</sub>
+<a name="def-1"></a> <sub>**[1]** Console/terminal, players, entities, command blocks, etc.</sub>
 
-<a name="def-2"></a> <sub>**[2]** If ran by console, it will only consider the primary world of the server. This can be changed to consider all worlds [if requested](https://github.com/srnyx/annoying-api/issues/new/choose).</sub>
+<a name="def-2"></a> <sub>**[2]** These ignore the player that ran the command, else it would always just run it for themselves.</sub>
+
+<a name="def-3"></a> <sub>**[3]** Players, entities, command blocks, etc.</sub>
+
+<a name="def-4"></a> <sub>**[4]** If ran by console, it will only consider the primary world of the server. This can be changed to consider all worlds [if requested](https://github.com/srnyx/annoying-api/issues/new/choose).</sub>
 
 ## Types
 
