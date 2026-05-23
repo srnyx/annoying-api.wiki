@@ -15,7 +15,7 @@ The default prefix is `!`, but this may differ by plugin!
 | `!offline` | `players` | All offline players | Anything |
 | `!self` | `player` | Player who ran the command | Player |
 | `!nearest_player` <sup>[[1]](#def-1)</sup> | `player` | Closest player (excluding self) | Player |
-| `!random_player` <sup>[[2]](#def-2)</sup> | `player` | A random player on the server | Anything |
+| `!random_player` | `player` | A random player on the server | Anything |
 | `!entities` | `entities` | All entities (including players) | Anything |
 | `!nearest_entity` <sup>[[1]](#def-1)</sup> | `entity` | Closest entity (including players, excluding self) | Player |
 | `!random_entity` <sup>[[2]](#def-2)</sup> | `entity` | A random entity on the server (including players) | Anything |
