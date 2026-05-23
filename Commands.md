@@ -1,6 +1,7 @@
 # Table of contents
 
 - [Entity Selectors](#entity-selectors-)
+  - [Types](#types)
 
 # Entity Selectors [↑](#table-of-contents)
 
