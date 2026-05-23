@@ -14,13 +14,15 @@ The default prefix is `!`, but this may differ by plugin!
 | `!online` | `players` | All online players | Anything |
 | `!offline` | `players` | All offline players | Anything |
 | `!self` | `player` | Player who ran the command | Player |
-| `!nearest_player` * | `player` | Closest player (excluding self) | Player |
-| `!random_player` | `player` | A random player on the server | Anything |
+| `!nearest_player` <sup>[[1]](#def-1)</sup> | `player` | Closest player (excluding self) | Player |
+| `!random_player` <sup>[[2]](#def-2)</sup> | `player` | A random player on the server | Anything |
 | `!entities` | `entities` | All entities (including players) | Anything |
-| `!nearest_entity` | `entity` | Closest entity (including players, excluding self) | Player |
-| `!random_entity` * | `entity` | A random entity on the server (including players) | Anything |
+| `!nearest_entity` <sup>[[1]](#def-1)</sup> | `entity` | Closest entity (including players, excluding self) | Player |
+| `!random_entity` <sup>[[2]](#def-2)</sup> | `entity` | A random entity on the server (including players) | Anything |
 
-\* *If ran by console, it will only consider the primary world of the server. This can be changed to consider all worlds [if requested](https://github.com/srnyx/annoying-api/issues/new/choose).*
+<a name="def-1"></a> <sub>**[1]** These ignore the player that ran the command, else it would always just run it for themselves.</sub>
+
+<a name="def-2"></a> <sub>**[2]** If ran by console, it will only consider the primary world of the server. This can be changed to consider all worlds [if requested](https://github.com/srnyx/annoying-api/issues/new/choose).</sub>
 
 ## Types
 
