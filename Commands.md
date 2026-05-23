@@ -16,10 +16,10 @@ The default prefix is `!`, but this may differ by plugin!
 | `!online` | `players` | All online players | Anything <sup>[[1]](#def-1)</sup> |
 | `!offline` | `players` | All offline players | Anything <sup>[[1]](#def-1)</sup> |
 | `!self` | `player` | Player who ran the command | Player |
-| `!nearest_player` <sup>[[2]](#def-2)</sup> | `player` | Closest player (excluding self) | Anything with location data <sup>[[3]](#def-3)</sup> |
+| `!nearest_player` <sup>[[2]](#def-2)</sup> | `player` | Closest player (excluding self) | Anything with a location <sup>[[3]](#def-3)</sup> |
 | `!random_player` | `player` | A random player on the server | Anything <sup>[[1]](#def-1)</sup> |
 | `!entities` | `entities` | All entities (including players) | Anything <sup>[[1]](#def-1)</sup> |
-| `!nearest_entity` <sup>[[2]](#def-2)</sup> | `entity` | Closest entity (including players, excluding self) | Anything with location data <sup>[[3]](#def-3)</sup> |
+| `!nearest_entity` <sup>[[2]](#def-2)</sup> | `entity` | Closest entity (including players, excluding self) | Anything with a location <sup>[[3]](#def-3)</sup> |
 | `!random_entity` <sup>[[4]](#def-4)</sup> | `entity` | A random entity on the server (including players) | Anything <sup>[[1]](#def-1)</sup> |
 
 <a name="def-1"></a> <sub>**[1]** Console/terminal, players, entities, command blocks, etc.</sub>
